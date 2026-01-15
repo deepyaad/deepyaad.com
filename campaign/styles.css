@@ -1,0 +1,372 @@
+@font-face {
+    font-family: 'Futura Semi Bold';
+    src: url('fonts/a_FuturicaLt SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Computer Modern';
+    src: url('fonts/cmunrm.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Computer Modern';
+    src: url('fonts/cmunsi.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Computer Modern';
+    src: url('fonts/cmunbx.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Computer Modern';
+    src: url('fonts/cmunbi.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --green: #0D9341;
+    --black: #000000;
+    --gold: #FCD116;
+    --white: #FFFFFF;
+    --text-color: #000000;
+}
+
+body {
+    font-family: 'Futura Semi Bold', 'Futura', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--green);
+    color: var(--text-color);
+    line-height: 1.6;
+    font-weight: 600;
+}
+
+/* Policy subheadings in Futura SemiBold */
+.policy-text {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--text-color);
+    flex: 1;
+    font-family: 'Futura Semi Bold', 'Futura', sans-serif;
+    letter-spacing: normal;
+}
+
+/* Policy details in Computer Modern */
+.policy-details {
+    font-family: 'Computer Modern', serif;
+    letter-spacing: normal;
+    padding: 1rem 2rem;
+    background-color: #f8f9fa;
+    border-top: 1px solid var(--gold);
+    margin-top: 1rem;
+}
+
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: var(--black);
+    color: var(--white);
+    padding: 8px;
+    text-decoration: none;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Header Styles */
+.header {
+    background-color: var(--black);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.menu-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-image {
+    max-width: 100%;
+    height: auto;
+    max-height: 80px;
+    display: block;
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.main-nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.9375rem;
+    transition: opacity 0.2s;
+}
+
+.main-nav a:hover {
+    opacity: 0.8;
+}
+
+/* Main Content */
+.main-content {
+    min-height: calc(100vh - 200px);
+    padding: 3rem 0;
+}
+
+.platform-header {
+    text-align: center;
+    padding: 2rem 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.platform-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.platform-title h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--black);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+}
+
+.red-line {
+    height: 2px;
+    background-color: var(--gold);
+    flex: 1;
+    max-width: 200px;
+}
+
+.main-slogan {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--text-color);
+    line-height: 1.2;
+    margin: 0;
+    letter-spacing: -0.05em;
+}
+
+.slogan-first-line {
+    letter-spacing: normal;
+}
+
+/* Sections Container */
+.sections-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.policy-section {
+    margin-bottom: 2rem;
+}
+
+.section-header {
+    background-color: var(--white);
+    padding: 1.5rem 2rem;
+    border-top: 2px solid var(--gold);
+    border-bottom: 2px solid var(--gold);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    user-select: none;
+    border-radius: 8px 8px 0 0;
+}
+
+.section-header:hover {
+    background-color: #f8f9fa;
+}
+
+.section-header h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-color);
+    text-transform: uppercase;
+    letter-spacing: -0.03em;
+    margin: 0;
+    flex: 1;
+}
+
+.section-toggle {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: transform 0.3s;
+}
+
+.section-header.expanded .section-toggle {
+    transform: rotate(45deg);
+}
+
+.policy-items {
+    background-color: var(--white);
+    display: none;
+    overflow: hidden;
+    border-radius: 0 0 8px 8px;
+    border-bottom: 2px solid var(--gold);
+}
+
+.policy-items.expanded {
+    display: block;
+}
+
+.policy-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 2rem;
+    border-bottom: 1px solid var(--gold);
+}
+
+.policy-item:last-child {
+    border-bottom: none;
+    border-radius: 0 0 8px 8px;
+}
+
+.policy-item:last-child {
+    border-bottom: none;
+}
+
+.expand-btn {
+    background: none;
+    border: 2px solid var(--text-color);
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    flex-shrink: 0;
+}
+
+.expand-btn:hover {
+    background-color: var(--text-color);
+}
+
+.expand-btn:hover svg path {
+    stroke: var(--white);
+}
+
+.expand-btn.expanded svg {
+    transform: rotate(45deg);
+}
+
+/* Footer */
+.footer {
+    background-color: var(--black);
+    color: var(--white);
+    padding: 2rem 1.5rem;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-content p {
+    margin: 0.5rem 0;
+    font-size: 0.875rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .logo-image {
+        max-height: 60px;
+    }
+
+    .main-slogan {
+        font-size: 2rem;
+    }
+
+    .platform-title {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .red-line {
+        max-width: 100px;
+    }
+
+    .section-header,
+    .policy-item {
+        padding: 1rem 1.5rem;
+    }
+
+    .policy-text {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-slogan {
+        font-size: 1.5rem;
+    }
+
+    .logo-image {
+        max-height: 50px;
+    }
+
+    .section-header h2 {
+        font-size: 1.25rem;
+    }
+}
+

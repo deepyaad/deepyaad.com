@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/campaign/"
+  status = 301
+  force = true
+
